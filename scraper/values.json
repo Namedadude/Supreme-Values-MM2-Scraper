@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "December 5th, 2026 at 2:59 AM",
-  "scrapedAt": "December 7th, 2026 at 7:43 PM UTC",
+  "lastUpdated": "December 7th, 2026 at 10:46 PM",
+  "scrapedAt": "December 8th, 2026 at 1:13 AM UTC",
   "itemCount": 974,
   "items": {
     "2015": {
@@ -31,8 +31,8 @@
     },
     "gingerscope": {
       "name": "Gingerscope",
-      "value": "17000",
-      "numericValue": 17000,
+      "value": "17250",
+      "numericValue": 17250,
       "type": "gun",
       "rarity": "ancient",
       "isChroma": false,
@@ -44,8 +44,8 @@
     },
     "traveler's axe": {
       "name": "Traveler's Axe",
-      "value": "7000",
-      "numericValue": 7000,
+      "value": "7100",
+      "numericValue": 7100,
       "type": "knife",
       "rarity": "ancient",
       "isChroma": false,
@@ -57,21 +57,21 @@
     },
     "celestial": {
       "name": "Celestial",
-      "value": "2150",
-      "numericValue": 2150,
+      "value": "2100",
+      "numericValue": 2100,
       "type": "unknown",
       "rarity": "ancient",
       "isChroma": false,
       "year": null,
       "category": "ancients",
-      "stability": "Stable",
+      "stability": "Receding",
       "demand": "5",
       "tier": null
     },
     "vampire's axe": {
       "name": "Vampire's Axe",
-      "value": "1125",
-      "numericValue": 1125,
+      "value": "1175",
+      "numericValue": 1175,
       "type": "knife",
       "rarity": "ancient",
       "isChroma": false,
@@ -369,8 +369,8 @@
     },
     "chroma evergun": {
       "name": "Chroma Evergun",
-      "value": "53000",
-      "numericValue": 53000,
+      "value": "52000",
+      "numericValue": 52000,
       "type": "gun",
       "rarity": "chroma",
       "isChroma": true,
@@ -382,8 +382,8 @@
     },
     "chroma evergreen": {
       "name": "Chroma Evergreen",
-      "value": "43000",
-      "numericValue": 43000,
+      "value": "42000",
+      "numericValue": 42000,
       "type": "unknown",
       "rarity": "chroma",
       "isChroma": true,
@@ -421,8 +421,8 @@
     },
     "chroma vampire's gun": {
       "name": "Chroma Vampire's Gun",
-      "value": "23500",
-      "numericValue": 23500,
+      "value": "24000",
+      "numericValue": 24000,
       "type": "gun",
       "rarity": "chroma",
       "isChroma": true,
@@ -486,14 +486,14 @@
     },
     "chroma emberscythe": {
       "name": "Chroma Emberscythe",
-      "value": "6750",
-      "numericValue": 6750,
+      "value": "6500",
+      "numericValue": 6500,
       "type": "knife",
       "rarity": "chroma",
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "Fluctuating",
+      "stability": "Underpaid For",
       "demand": "5",
       "tier": null
     },
@@ -655,8 +655,8 @@
     },
     "chroma immortal": {
       "name": "Chroma Immortal",
-      "value": "1175",
-      "numericValue": 1175,
+      "value": "1125",
+      "numericValue": 1125,
       "type": "unknown",
       "rarity": "chroma",
       "isChroma": true,
@@ -668,8 +668,8 @@
     },
     "chroma mortal": {
       "name": "Chroma Mortal",
-      "value": "1175",
-      "numericValue": 1175,
+      "value": "1125",
+      "numericValue": 1125,
       "type": "unknown",
       "rarity": "chroma",
       "isChroma": true,
@@ -1045,8 +1045,8 @@
     },
     "traveler's gun": {
       "name": "Traveler's Gun",
-      "value": "4500",
-      "numericValue": 4500,
+      "value": "4600",
+      "numericValue": 4600,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
@@ -1058,8 +1058,8 @@
     },
     "evergun": {
       "name": "Evergun",
-      "value": "3700",
-      "numericValue": 3700,
+      "value": "3600",
+      "numericValue": 3600,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
@@ -1071,8 +1071,8 @@
     },
     "evergreen": {
       "name": "Evergreen",
-      "value": "3150",
-      "numericValue": 3150,
+      "value": "3000",
+      "numericValue": 3000,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
@@ -1084,8 +1084,8 @@
     },
     "constellation": {
       "name": "Constellation",
-      "value": "2625",
-      "numericValue": 2625,
+      "value": "2600",
+      "numericValue": 2600,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
@@ -1136,8 +1136,8 @@
     },
     "vampire's gun": {
       "name": "Vampire's Gun",
-      "value": "1575",
-      "numericValue": 1575,
+      "value": "1600",
+      "numericValue": 1600,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
@@ -1474,8 +1474,8 @@
     },
     "snow dagger": {
       "name": "Snow Dagger",
-      "value": "175",
-      "numericValue": 175,
+      "value": "180",
+      "numericValue": 180,
       "type": "knife",
       "rarity": "godly",
       "isChroma": false,
@@ -1487,8 +1487,8 @@
     },
     "treat": {
       "name": "Treat",
-      "value": "175",
-      "numericValue": 175,
+      "value": "180",
+      "numericValue": 180,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
@@ -1500,8 +1500,8 @@
     },
     "sweet": {
       "name": "Sweet",
-      "value": "170",
-      "numericValue": 170,
+      "value": "175",
+      "numericValue": 175,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
@@ -1524,6 +1524,19 @@
       "demand": "3",
       "tier": null
     },
+    "candy": {
+      "name": "Candy",
+      "value": "130",
+      "numericValue": 130,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Stable",
+      "demand": "3",
+      "tier": null
+    },
     "borealis": {
       "name": "Borealis",
       "value": "130",
@@ -1535,19 +1548,6 @@
       "category": "godlies",
       "stability": "Stable",
       "demand": "2",
-      "tier": null
-    },
-    "candy": {
-      "name": "Candy",
-      "value": "125",
-      "numericValue": 125,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "Doing Well",
-      "demand": "3",
       "tier": null
     },
     "embersickle": {

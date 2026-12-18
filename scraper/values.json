@@ -1,7 +1,7 @@
 {
   "lastUpdated": "December 18th, 2026 at 12:14 AM",
-  "scrapedAt": "December 18th, 2026 at 7:02 PM UTC",
-  "itemCount": 974,
+  "scrapedAt": "December 18th, 2026 at 11:03 PM UTC",
+  "itemCount": 1006,
   "items": {
     "2015": {
       "name": "2015",
@@ -131,6 +131,19 @@
       "category": "ancients",
       "stability": "Stable",
       "demand": "3",
+      "tier": null
+    },
+    "peppermint hammer": {
+      "name": "Peppermint Hammer",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "ancient",
+      "isChroma": false,
+      "year": null,
+      "category": "ancients",
+      "stability": "N/A",
+      "demand": "0",
       "tier": null
     },
     "icebreaker": {
@@ -443,6 +456,84 @@
       "category": "chromas",
       "stability": "Stable",
       "demand": "6",
+      "tier": null
+    },
+    "chroma cookiegun": {
+      "name": "Chroma Cookiegun",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "chroma frosting": {
+      "name": "Chroma Frosting",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "chroma gingerspray": {
+      "name": "Chroma Gingerspray",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "chroma icing": {
+      "name": "Chroma Icing",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "chroma lollipop": {
+      "name": "Chroma Lollipop",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "chroma peppermint hammer": {
+      "name": "Chroma Peppermint Hammer",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "N/A",
+      "demand": "0",
       "tier": null
     },
     "chroma raygun": {
@@ -1355,6 +1446,71 @@
       "demand": "4",
       "tier": null
     },
+    "cookiegun": {
+      "name": "Cookiegun",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "frosting": {
+      "name": "Frosting",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "gingerspray": {
+      "name": "Gingerspray",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "icing": {
+      "name": "Icing",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "lollipop": {
+      "name": "Lollipop",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
     "batwing (godly)": {
       "name": "Batwing",
       "value": "1000000",
@@ -1537,7 +1693,7 @@
       "demand": "2",
       "tier": null
     },
-    "candy": {
+    "candy (godly)": {
       "name": "Candy",
       "value": "130",
       "numericValue": 130,
@@ -3240,6 +3396,32 @@
       "demand": "1",
       "tier": null
     },
+    "gifts (gun) (legendary)": {
+      "name": "Gifts",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "legendary",
+      "isChroma": false,
+      "year": null,
+      "category": "legendaries",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "gifts (knife) (legendary)": {
+      "name": "Gifts",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "legendary",
+      "isChroma": false,
+      "year": null,
+      "category": "legendaries",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
     "arctic (knife)": {
       "name": "Arctic",
       "value": "0.6",
@@ -4291,6 +4473,58 @@
       "category": "rares",
       "stability": "Stable",
       "demand": "1",
+      "tier": null
+    },
+    "candy (gun)": {
+      "name": "Candy",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "rare",
+      "isChroma": false,
+      "year": null,
+      "category": "rares",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "candy (knife)": {
+      "name": "Candy",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "rare",
+      "isChroma": false,
+      "year": null,
+      "category": "rares",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "frost rune (gun)": {
+      "name": "Frost Rune",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "rare",
+      "isChroma": false,
+      "year": null,
+      "category": "rares",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "frost rune (knife)": {
+      "name": "Frost Rune",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "rare",
+      "isChroma": false,
+      "year": null,
+      "category": "rares",
+      "stability": "N/A",
+      "demand": "0",
       "tier": null
     },
     "gingerbread (gun) (rare)": {
@@ -5760,6 +5994,84 @@
       "category": "uncommons",
       "stability": "Stable",
       "demand": "1",
+      "tier": null
+    },
+    "cookies (gun)": {
+      "name": "Cookies",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": null,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "cookies (knife)": {
+      "name": "Cookies",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": null,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "presents": {
+      "name": "Presents",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": null,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "sweater (2026)": {
+      "name": "Sweater",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": 2026,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "wrapping (gun)": {
+      "name": "Wrapping",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": null,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "wrapping (knife)": {
+      "name": "Wrapping",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "uncommon",
+      "isChroma": false,
+      "year": null,
+      "category": "uncommons",
+      "stability": "N/A",
+      "demand": "0",
       "tier": null
     },
     "gingerbread (gun) (2020)": {
@@ -7933,7 +8245,7 @@
       "demand": "3",
       "tier": null
     },
-    "gifts (knife)": {
+    "gifts (knife) (common)": {
       "name": "Gifts",
       "value": "95",
       "numericValue": 95,
@@ -8687,6 +8999,110 @@
       "demand": "1",
       "tier": null
     },
+    "candy swirl (common)": {
+      "name": "Candy Swirl",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "mints": {
+      "name": "Mints",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "plushies": {
+      "name": "Plushies",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "present (2026)": {
+      "name": "Present",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "common",
+      "isChroma": false,
+      "year": 2026,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "snow whisp (gun)": {
+      "name": "Snow Whisp",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "snow whisp (knife)": {
+      "name": "Snow Whisp",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "wreath (gun)": {
+      "name": "Wreath",
+      "value": "0",
+      "numericValue": 0,
+      "type": "gun",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
+    "wreath (knife)": {
+      "name": "Wreath",
+      "value": "0",
+      "numericValue": 0,
+      "type": "knife",
+      "rarity": "common",
+      "isChroma": false,
+      "year": null,
+      "category": "commons",
+      "stability": "N/A",
+      "demand": "0",
+      "tier": null
+    },
     "apocalypse (knife)": {
       "name": "Apocalypse",
       "value": "0.6",
@@ -9116,7 +9532,7 @@
       "demand": "1",
       "tier": null
     },
-    "gifts (gun)": {
+    "gifts (gun) (common)": {
       "name": "Gifts",
       "value": "0.3",
       "numericValue": 0.3,

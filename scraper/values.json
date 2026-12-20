@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "December 18th, 2026 at 12:14 AM",
-  "scrapedAt": "December 19th, 2026 at 9:30 PM UTC",
+  "lastUpdated": "December 20th, 2026 at 10:14 PM",
+  "scrapedAt": "December 20th, 2026 at 8:55 PM UTC",
   "itemCount": 1006,
   "items": {
     "2015": {
@@ -31,41 +31,54 @@
     },
     "gingerscope": {
       "name": "Gingerscope",
-      "value": "16500",
-      "numericValue": 16500,
+      "value": "16750",
+      "numericValue": 16750,
       "type": "gun",
       "rarity": "ancient",
       "isChroma": false,
       "year": null,
       "category": "ancients",
-      "stability": "Underpaid For",
-      "demand": "5",
+      "stability": "Stable",
+      "demand": "6",
       "tier": null
     },
     "traveler's axe": {
       "name": "Traveler's Axe",
-      "value": "6500",
-      "numericValue": 6500,
+      "value": "6400",
+      "numericValue": 6400,
       "type": "knife",
-      "rarity": "ancient",
-      "isChroma": false,
-      "year": null,
-      "category": "ancients",
-      "stability": "Underpaid For",
-      "demand": "5",
-      "tier": null
-    },
-    "celestial": {
-      "name": "Celestial",
-      "value": "1950",
-      "numericValue": 1950,
-      "type": "unknown",
       "rarity": "ancient",
       "isChroma": false,
       "year": null,
       "category": "ancients",
       "stability": "Stable",
       "demand": "5",
+      "tier": null
+    },
+    "peppermint hammer": {
+      "name": "Peppermint Hammer",
+      "value": "2000",
+      "numericValue": 2000,
+      "type": "unknown",
+      "rarity": "ancient",
+      "isChroma": false,
+      "year": null,
+      "category": "ancients",
+      "stability": "Overpaid For",
+      "demand": "7",
+      "tier": null
+    },
+    "celestial": {
+      "name": "Celestial",
+      "value": "2000",
+      "numericValue": 2000,
+      "type": "unknown",
+      "rarity": "ancient",
+      "isChroma": false,
+      "year": null,
+      "category": "ancients",
+      "stability": "Stable",
+      "demand": "6",
       "tier": null
     },
     "vampire's axe": {
@@ -131,19 +144,6 @@
       "category": "ancients",
       "stability": "Stable",
       "demand": "3",
-      "tier": null
-    },
-    "peppermint hammer": {
-      "name": "Peppermint Hammer",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "ancient",
-      "isChroma": false,
-      "year": null,
-      "category": "ancients",
-      "stability": "N/A",
-      "demand": "0",
       "tier": null
     },
     "icebreaker": {
@@ -458,6 +458,19 @@
       "demand": "6",
       "tier": null
     },
+    "chroma peppermint hammer": {
+      "name": "Chroma Peppermint Hammer",
+      "value": "0",
+      "numericValue": 0,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "Overpaid For",
+      "demand": "9",
+      "tier": null
+    },
     "chroma cookiegun": {
       "name": "Chroma Cookiegun",
       "value": "0",
@@ -467,21 +480,8 @@
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "chroma frosting": {
-      "name": "Chroma Frosting",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "chroma",
-      "isChroma": true,
-      "year": null,
-      "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
+      "stability": "Overpaid For",
+      "demand": "8",
       "tier": null
     },
     "chroma gingerspray": {
@@ -493,21 +493,8 @@
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "chroma icing": {
-      "name": "Chroma Icing",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "chroma",
-      "isChroma": true,
-      "year": null,
-      "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
+      "stability": "Overpaid For",
+      "demand": "8",
       "tier": null
     },
     "chroma lollipop": {
@@ -519,21 +506,8 @@
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "chroma peppermint hammer": {
-      "name": "Chroma Peppermint Hammer",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "chroma",
-      "isChroma": true,
-      "year": null,
-      "category": "chromas",
-      "stability": "N/A",
-      "demand": "0",
+      "stability": "Overpaid For",
+      "demand": "7",
       "tier": null
     },
     "chroma raygun": {
@@ -551,15 +525,15 @@
     },
     "chroma sunrise": {
       "name": "Chroma Sunrise",
-      "value": "8900",
-      "numericValue": 8900,
+      "value": "9000",
+      "numericValue": 9000,
       "type": "unknown",
       "rarity": "chroma",
       "isChroma": true,
       "year": null,
       "category": "chromas",
       "stability": "Stable",
-      "demand": "6",
+      "demand": "5",
       "tier": null
     },
     "chroma snowcannon": {
@@ -590,15 +564,15 @@
     },
     "chroma sunset": {
       "name": "Chroma Sunset",
-      "value": "6250",
-      "numericValue": 6250,
+      "value": "6400",
+      "numericValue": 6400,
       "type": "unknown",
       "rarity": "chroma",
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "Doing Well",
-      "demand": "6",
+      "stability": "Stable",
+      "demand": "5",
       "tier": null
     },
     "chroma blizzard": {
@@ -692,6 +666,32 @@
       "demand": "5",
       "tier": null
     },
+    "chroma frosting": {
+      "name": "Chroma Frosting",
+      "value": "1800",
+      "numericValue": 1800,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "Doing Well",
+      "demand": "6",
+      "tier": null
+    },
+    "chroma icing": {
+      "name": "Chroma Icing",
+      "value": "1800",
+      "numericValue": 1800,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "Doing Well",
+      "demand": "6",
+      "tier": null
+    },
     "chroma treat": {
       "name": "Chroma Treat",
       "value": "1775",
@@ -733,8 +733,8 @@
     },
     "chroma embersickle": {
       "name": "Chroma Embersickle",
-      "value": "1350",
-      "numericValue": 1350,
+      "value": "1325",
+      "numericValue": 1325,
       "type": "knife",
       "rarity": "chroma",
       "isChroma": true,
@@ -746,6 +746,19 @@
     },
     "chroma immortal": {
       "name": "Chroma Immortal",
+      "value": "1275",
+      "numericValue": 1275,
+      "type": "unknown",
+      "rarity": "chroma",
+      "isChroma": true,
+      "year": null,
+      "category": "chromas",
+      "stability": "Stable",
+      "demand": "5",
+      "tier": null
+    },
+    "chroma mortal": {
+      "name": "Chroma Mortal",
       "value": "1250",
       "numericValue": 1250,
       "type": "unknown",
@@ -753,21 +766,8 @@
       "isChroma": true,
       "year": null,
       "category": "chromas",
-      "stability": "Doing Well",
-      "demand": "6",
-      "tier": null
-    },
-    "chroma mortal": {
-      "name": "Chroma Mortal",
-      "value": "1225",
-      "numericValue": 1225,
-      "type": "unknown",
-      "rarity": "chroma",
-      "isChroma": true,
-      "year": null,
-      "category": "chromas",
-      "stability": "Doing Well",
-      "demand": "6",
+      "stability": "Stable",
+      "demand": "5",
       "tier": null
     },
     "chroma sands": {
@@ -1136,47 +1136,47 @@
     },
     "traveler's gun": {
       "name": "Traveler's Gun",
-      "value": "4200",
-      "numericValue": 4200,
+      "value": "4100",
+      "numericValue": 4100,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
       "year": null,
       "category": "godlies",
-      "stability": "Underpaid For",
+      "stability": "Stable",
       "demand": "5",
       "tier": null
     },
     "evergun": {
       "name": "Evergun",
-      "value": "3450",
-      "numericValue": 3450,
+      "value": "3550",
+      "numericValue": 3550,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
       "year": null,
       "category": "godlies",
-      "stability": "Improving",
+      "stability": "Doing Well",
       "demand": "5",
       "tier": null
     },
     "evergreen": {
       "name": "Evergreen",
-      "value": "2850",
-      "numericValue": 2850,
+      "value": "2950",
+      "numericValue": 2950,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
       "year": null,
       "category": "godlies",
-      "stability": "Improving",
+      "stability": "Doing Well",
       "demand": "5",
       "tier": null
     },
     "constellation": {
       "name": "Constellation",
-      "value": "2525",
-      "numericValue": 2525,
+      "value": "2575",
+      "numericValue": 2575,
       "type": "unknown",
       "rarity": "godly",
       "isChroma": false,
@@ -1184,6 +1184,19 @@
       "category": "godlies",
       "stability": "Stable",
       "demand": "5",
+      "tier": null
+    },
+    "gingerspray": {
+      "name": "Gingerspray",
+      "value": "1950",
+      "numericValue": 1950,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Overpaid For",
+      "demand": "7",
       "tier": null
     },
     "turkey": {
@@ -1227,8 +1240,8 @@
     },
     "vampire's gun": {
       "name": "Vampire's Gun",
-      "value": "1600",
-      "numericValue": 1600,
+      "value": "1525",
+      "numericValue": 1525,
       "type": "gun",
       "rarity": "godly",
       "isChroma": false,
@@ -1342,6 +1355,19 @@
       "demand": "5",
       "tier": null
     },
+    "cookiegun": {
+      "name": "Cookiegun",
+      "value": "575",
+      "numericValue": 575,
+      "type": "gun",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Doing Well",
+      "demand": "5",
+      "tier": null
+    },
     "soul": {
       "name": "Soul",
       "value": "480",
@@ -1365,6 +1391,19 @@
       "year": null,
       "category": "godlies",
       "stability": "Stable",
+      "demand": "5",
+      "tier": null
+    },
+    "lollipop": {
+      "name": "Lollipop",
+      "value": "450",
+      "numericValue": 450,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Doing Well",
       "demand": "5",
       "tier": null
     },
@@ -1444,71 +1483,6 @@
       "category": "godlies",
       "stability": "Stable",
       "demand": "4",
-      "tier": null
-    },
-    "cookiegun": {
-      "name": "Cookiegun",
-      "value": "0",
-      "numericValue": 0,
-      "type": "gun",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "frosting": {
-      "name": "Frosting",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "gingerspray": {
-      "name": "Gingerspray",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "icing": {
-      "name": "Icing",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "N/A",
-      "demand": "0",
-      "tier": null
-    },
-    "lollipop": {
-      "name": "Lollipop",
-      "value": "0",
-      "numericValue": 0,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "N/A",
-      "demand": "0",
       "tier": null
     },
     "batwing (godly)": {
@@ -1626,6 +1600,32 @@
       "category": "godlies",
       "stability": "Stable",
       "demand": "3",
+      "tier": null
+    },
+    "frosting": {
+      "name": "Frosting",
+      "value": "225",
+      "numericValue": 225,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Doing Well",
+      "demand": "4",
+      "tier": null
+    },
+    "icing": {
+      "name": "Icing",
+      "value": "225",
+      "numericValue": 225,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Doing Well",
+      "demand": "4",
       "tier": null
     },
     "snow dagger": {

@@ -1,6 +1,6 @@
 {
   "lastUpdated": "December 22nd, 2026 at 10:41 PM",
-  "scrapedAt": "December 22nd, 2026 at 7:49 PM UTC",
+  "scrapedAt": "December 23rd, 2026 at 10:25 AM UTC",
   "itemCount": 1006,
   "items": {
     "2015": {
@@ -1472,19 +1472,6 @@
       "demand": "4",
       "tier": null
     },
-    "lollipop": {
-      "name": "Lollipop",
-      "value": "275",
-      "numericValue": 275,
-      "type": "unknown",
-      "rarity": "godly",
-      "isChroma": false,
-      "year": null,
-      "category": "godlies",
-      "stability": "Fluctuating",
-      "demand": "4",
-      "tier": null
-    },
     "batwing (godly)": {
       "name": "Batwing",
       "value": "1000000",
@@ -1521,6 +1508,19 @@
       "year": null,
       "category": "godlies",
       "stability": "Stable",
+      "demand": "4",
+      "tier": null
+    },
+    "lollipop": {
+      "name": "Lollipop",
+      "value": "275",
+      "numericValue": 275,
+      "type": "unknown",
+      "rarity": "godly",
+      "isChroma": false,
+      "year": null,
+      "category": "godlies",
+      "stability": "Fluctuating",
       "demand": "4",
       "tier": null
     },
